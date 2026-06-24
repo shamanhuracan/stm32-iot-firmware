@@ -1,0 +1,25 @@
+# Build output
+Debug/
+Release/
+build/
+*.o
+*.elf
+*.bin
+*.hex
+*.map
+*.list
+*.su
+
+# STM32CubeIDE / Eclipse specific
+.metadata/
+.settings/
+*.launch
+
+# Keep project files (важно НЕ игнорировать!)
+!.cproject
+!.project
+!.mxproject
+
+# OS junk
+.DS_Store
+Thumbs.db
